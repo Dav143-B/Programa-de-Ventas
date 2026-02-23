@@ -1,0 +1,14 @@
+# Archivos de configuración locales de IntelliJ (No subir)
+.idea/
+*.iml
+
+# Archivos compilados (No subir, cada PC los genera sola)
+out/
+target/
+
+# Facturas PDF generadas localmente (Para no llenar el repositorio)
+*.pdf
+
+# NOTA SOBRE BASES DE DATOS (.dat)
+# Dejaré que los archivos .dat SÍ se suban para que al bajar el repo en tu trabajo
+# tengas a tu usuario 'admin' y tu inventario listos para la presentación.
