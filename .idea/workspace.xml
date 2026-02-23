@@ -4,17 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="18b71d3a-7209-4f21-b132-8c51f266268e" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/.gitignore" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Program/DetalleVenta.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Program/DetalleVenta.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Program/Factura.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Program/Factura.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Program/GestionVentas.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Program/GestionVentas.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Program/Producto.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Program/Producto.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Program/SistemaVentasUI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Program/SistemaVentasUI.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/Program/Usuario.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/Program/Usuario.java" afterDir="false" />
-    </list>
+    <list default="true" id="18b71d3a-7209-4f21-b132-8c51f266268e" name="Changes" comment="Versión 1.0 Sistema de Ventas con Autocompletado y Usuarios" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -87,6 +77,19 @@
       <option name="presentableId" value="Default" />
       <updated>1771825474603</updated>
     </task>
+    <task id="LOCAL-00001" summary="Versión 1.0 Sistema de Ventas con Autocompletado y Usuarios">
+      <option name="closed" value="true" />
+      <created>1771840506123</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1771840506123</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Versión 1.0 Sistema de Ventas con Autocompletado y Usuarios" />
+    <option name="LAST_COMMIT_MESSAGE" value="Versión 1.0 Sistema de Ventas con Autocompletado y Usuarios" />
   </component>
 </project>
